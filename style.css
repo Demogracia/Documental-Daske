@@ -395,6 +395,10 @@ body {
 
 }
 
+.productora-name span {
+  color: var(--primary-red);
+}
+
 .productora-name {
   font-size: 2rem;
   text-transform: uppercase;

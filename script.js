@@ -2,22 +2,22 @@
 
 const podcastEpisodes = [
   {
-    title: "Capítulo 1: Titulo capítulo 1",
-    description: "Breve descripción del capítulo 1.",
-    cover: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=600&q=80",
-    youtubeUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    title: "Capítulo 1: Barrio",
+    description: "No es solo una dirección. Es cómo caminas, saludas y desconfías. Te protege y te pesa, aunque ya te hayas mudado muy lejos.",
+    cover: "imagen1.jpeg",
+    youtubeUrl: "https://open.spotify.com/episode/2hanw2Zb01f1GqGhVhuvOZ?si=gSWTZ6KqSzuhaghPAAr44A"
   },
   {
-    title: "Capítulo 2: Titulo capítulo 2",
-    description: "Breve descripción del capítulo 2.",
-    cover: "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=600&q=80",
-    youtubeUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    title: "Capítulo 2: Crew",
+    description: "No se arma con contrato. Se arma con quien te presta el micro, te corrige sin burlarse y aparece a las 2 AM. Lealtad sin público ni éxito.",
+    cover: "imagen2.jpeg",
+    youtubeUrl: "https://open.spotify.com/episode/4lED5jWuRD5DeCngSt4lJE?si=2J53kXE1RFufGXh3BXOKfA"
   },
   {
-    title: "Capítulo 3: Titulo capítulo 3",
-    description: "Breve descripción del capítulo 3.",
-    cover: "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=600&q=80",
-    youtubeUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    title: "Capítulo 3: Flow",
+    description: "No es lo que dices, es cómo lo dices. Tu manera de pararte en el beat, de respirar, de sonar a ti. No se copia, se forma con tu barrio, tu familia y tu casa.",
+    cover: "imagen3.jpeg",
+    youtubeUrl: "https://open.spotify.com/episode/1I9hJj8IWR8MLSde2NVXbA?si=Zq8fw0EvSGeANtwn4e1TEw"
   }
 ];
 
